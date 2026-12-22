@@ -45,19 +45,38 @@ const MODS = ref([
         to: "https://github.com/diamonddevv/luafy2"
     }
 ])
-
+const MODS_MARQUEE = ref([
+    {
+        src: "https://cdn.modrinth.com/data/XuOmlpzu/27c1e904d37d249529fbb81c5295d476902171b5.png",
+        title: "tappaa"
+    },
+    {
+        src: "https://cdn.modrinth.com/data/1HTMYuJn/4c02c8494b25839c0d0422cc434500b693ba8a19.png",
+        title: "simple trims"
+    },
+    {
+        src: "https://cdn.modrinth.com/data/3OjIiivw/79693d1e24f899d93e95e41b6e88d8bb85044100.png",
+        title: "luafy",
+    },
+    {
+        src: "https://cdn.modrinth.com/data/xLF168Wf/662ed0c0460f603535ebd7bce94763758803a572.png",
+        title: "overloaded"
+    }
+])
 const GAMES = ref([
     {
         icon: "material-symbols-light:payments",
         title: "NOT VERY CASH MONEY",
-        description: "fast-paced roguelike where everything has a cost. made for yogscast's jingle jam 2024",
-        to: "https://diamonddevv.itch.io/not-very-cash-money"
+        description: "fast-paced roguelite where everything has a cost. survive the onslaught, avoid debt.",
+        to: "https://diamonddevv.itch.io/not-very-cash-money",
+        for: "yogscast's jingle jam 2024."
     },
     {
         icon: "material-symbols-light:sailing",
         title: "cap' itulate",
-        description: "you are a drunken pirate, and you're under attack! made for yogscast's jingle jam 2025",
-        to: "https://diamonddevv.itch.io/cap-itulate"
+        description: "you are a drunken pirate, and your ship is under attack!",
+        to: "https://diamonddevv.itch.io/cap-itulate",
+        for: "yogscast's jingle jam 2025."
     },
     {
         icon: "material-symbols-light:book",
@@ -66,13 +85,13 @@ const GAMES = ref([
         to: "https://github.com/diamonddevv/skittle"
     }
 ])
-
 const OTHER = ref([
     {
         icon: "material-symbols-light:automation",
         title: "improvise-rov/astrid",
-        description: "world championship MATE ROV control software for impROVise, during 2026 competition season.",
-        to: "https://github.com/improvise-rov/astrid"
+        description: "custom-built prototype ROV control software in python",
+        to: "https://github.com/improvise-rov/astrid",
+        for: "impROVise during MATE ROV competition season 2026. it took us to St. Johns, Canada, for the world championship!"
     },
     {
         icon: "material-symbols-light:language",
@@ -94,13 +113,13 @@ const OTHER = ref([
 
 <UMain>
     <UPageHero
-    title="hi, im fynn."
-    description="tinkerer, game dev hobbyist and engineering nerd."
+        title="hi, im fynn."
+        description="tinkerer, game dev hobbyist and engineering nerd."
 
-    :ui="{
-        title: 'animate-fly-in',
-        description: 'animate-fly-in',
-    }"/>
+        :ui="{
+            title: 'animate-fly-in',
+            description: 'animate-fly-in',
+        }" />
     
 
     <USeparator />
@@ -123,24 +142,30 @@ const OTHER = ref([
                 to: 'https://github.com/diamonddevv',
                 icon: 'simple-icons:github',
                 color: 'primary'
+            },
+            {
+                label: 'Support',
+                to: 'https://ko-fi.com/diamonddevv/5',
+                icon: 'simple-icons:kofi',
+                color: 'secondary'
             }
         ]"
 
         :features="[
             {
-                icon: 'catppuccin:java-class',
-                title: 'mods',
-                description: 'i have made many game mods for minecraft using fabric, amassing thousands of downloads.'
+                icon: 'material-symbols-light:waves',
+                title: 'marine technology',
+                description: 'i have participated in the MATE ROV competition for over 5 years, at ranger and pioneer levels.'
             },
             {
-                icon: 'catppuccin:zap',
-                title: 'games',
-                description: 'i have made a few games as passion projects, usually for gamejams.'
+                icon: 'material-symbols-light:robot',
+                title: 'robotics',
+                description: 'beep boop! i love robotics, and i am studying for a masters degree in robotics and mechatronics engineering.'
             },
             {
-                icon: 'catppuccin:file',
-                title: 'other stuff',
-                description: 'other things i have made involve utilities for physical engineering projects.'
+                icon: 'iconoven:celtic-knot',
+                title: 'scottish',
+                description: 'i am very proud to be scottish. alba gu bràth!'
             }
         ]"
 
@@ -158,7 +183,7 @@ const OTHER = ref([
 
     <USeparator />
 
-    <ProjectsSection title="mods" icon="catppuccin:java-class", :grid_items="MODS">
+    <ProjectsSection title="mods" icon="catppuccin:java-class", :grid_items="MODS" :marquee_imgs="MODS_MARQUEE">
 
         <template #description>
 

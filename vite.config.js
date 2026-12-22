@@ -12,12 +12,12 @@ export default defineConfig({
     vue(),
     ui({
         ui: {
-        colors: {
-          primary: 'black',
-          neutral: 'neutral',
-          secondary: 'teal'
+          colors: {
+            primary: 'black',
+            neutral: 'neutral',
+            secondary: 'teal'
+          }
         }
-      }
     }),
     tailwindcss(),
     vueDevTools(),

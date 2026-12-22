@@ -1,3 +1,7 @@
+<script setup lang="ts">
+import ScotlandFlag from '../ScotlandFlag.vue';
+</script>
+
 
 
 <template>
@@ -5,7 +9,7 @@
     <UFooter>
         <template #left>
             <p class="text-muted text-sm">
-                made in scotland with <3
+                made in <ScotlandFlag /> with <3
             </p>
         </template>
 
