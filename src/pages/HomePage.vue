@@ -1,29 +1,10 @@
 
 <script setup>
-import ProjectsSection from '@/component/ProjectsSection.vue';
+import ModrinthDownloadCount from '@/component/element/ModrinthDownloadCount.vue';
+import ProjectsSection from '@/component/element/ProjectsSection.vue';
 import { ref } from 'vue';
 
-const MODRINTH_USER_ID = "LxPe44D3"
-const MODRINTH_API_ENDPOINT = `https://api.modrinth.com/v2/user/${MODRINTH_USER_ID}/projects`
 
-const TOTAL_MODRINTH_DOWNLOADS = ref("[loading..]")
-
-function getModrinthDownloads() {
-    fetch(MODRINTH_API_ENDPOINT)
-    .then(
-        d => d.json()
-    )
-    .then(
-        data => {
-            let downloads = 0
-            for (let idx in data) {
-                downloads += data[idx].downloads
-            }
-            TOTAL_MODRINTH_DOWNLOADS.value = downloads.toLocaleString()
-        }
-    )
-}
-getModrinthDownloads()
 
 const MODS = ref([
     {
@@ -35,7 +16,7 @@ const MODS = ref([
     {
         icon: "material-symbols-light:apparel",
         title: "simple trims",
-        description: "allow for the dynamic creation of armor trim materials without dealing with paletted permutations",
+        description: "armor trims, made easier and jankier",
         to: "https://modrinth.com/mod/simple-trims"
     },
     {
@@ -81,8 +62,9 @@ const GAMES = ref([
     {
         icon: "material-symbols-light:book",
         title: "skittle",
-        description: "simple, small, python pygame-ce/moderngl based game framework developed for my own use.",
-        to: "https://github.com/diamonddevv/skittle"
+        description: "simple, small, python pygame-ce/moderngl based game framework.",
+        to: "https://github.com/diamonddevv/skittle",
+        for: "my own personal use :P"
     }
 ])
 const OTHER = ref([
@@ -115,11 +97,7 @@ const OTHER = ref([
     <UPageHero
         title="hi, im fynn."
         description="tinkerer, game dev hobbyist and engineering nerd."
-
-        :ui="{
-            title: 'animate-fly-in',
-            description: 'animate-fly-in',
-        }" />
+    />
     
 
     <USeparator />
@@ -168,14 +146,6 @@ const OTHER = ref([
                 description: 'i am very proud to be scottish. alba gu bràth!'
             }
         ]"
-
-        :ui="{
-            title: 'animate-fly-in',
-            links: 'animate-fly-in',
-            description: 'animate-fly-in',
-            leadingIcon: 'animate-fly-in',
-            features: 'animate-fly-in'
-        }"
         >
 
 
@@ -189,7 +159,7 @@ const OTHER = ref([
 
             <p>
                 i am a minecraft mod developer with projects amassing a total of 
-                <span class="text-primary"> {{ TOTAL_MODRINTH_DOWNLOADS }} </span> 
+                <ModrinthDownloadCount />
                 downloads, and counting!
                 <br>
                 my most notable are shown below.

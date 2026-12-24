@@ -1,4 +1,6 @@
 <script setup>
+import { ref } from 'vue';
+
 
 const props = defineProps({
     title: String,
@@ -7,17 +9,13 @@ const props = defineProps({
     marquee_imgs: Object
 })
 
+
 </script>
 
 
 <template>
 
-<UPageSection :title="title" :icon="icon" :ui="{
-            title: 'animate-fly-in',
-            links: 'animate-fly-in',
-            description: 'animate-fly-in',
-            leadingIcon: 'animate-fly-in'
-        }">
+<UPageSection :title="title" :icon="icon">
 
     <template #description>
         <slot name="description"/>
@@ -42,6 +40,7 @@ const props = defineProps({
         v-for="src in marquee_imgs"
         alt=""
         v-bind="src"
+
         class="rounded-2xl size-32 ring-4"
         >
     </UMarquee>

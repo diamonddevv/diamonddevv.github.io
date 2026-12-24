@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import ScotlandFlag from '../ScotlandFlag.vue';
+import ScotlandFlag from '../element/ScotlandFlag.vue';
 </script>
 
 

@@ -6,7 +6,7 @@ import PageHeader from './component/layout/PageHeader.vue';
 import { useHead } from '@nuxt/ui/runtime/vue/stubs/base.js';
 
 useHead({
-  title: "diamonddevv.github.io"
+  title: "diamonddevv | fynn"
 })
 
 </script>

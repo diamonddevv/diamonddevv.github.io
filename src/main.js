@@ -2,19 +2,23 @@ import "./assets/css/main.css"
 
 import { createApp } from 'vue'
 import App from './App.vue'
-import { createRouter, createMemoryHistory } from "vue-router"
+import { createRouter, createWebHistory } from "vue-router"
 import ui from '@nuxt/ui/vue-plugin'
 
 import HomePage from "./pages/HomePage.vue"
+import ErrPage from "./pages/ErrPage.vue"
 
 const routes = [
-    { path: "/", component: HomePage }
+    { path: "/", component: HomePage },
+
+
+    { path: "/:pathMatch(.*)*", component: ErrPage }
 ]
 
 
 const app = createApp(App)
 export const router = createRouter({
-  history: createMemoryHistory(),
+  history: createWebHistory(),
   routes,
 })
 

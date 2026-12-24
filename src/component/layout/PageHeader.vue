@@ -3,7 +3,11 @@
     <UHeader to="/">
 
         <template #title>
+            <span class="inline-flex items-center gap-1">
+            <img src="@/assets/img/ddv.png" class="max-h-8" />
             <p>diamonddevv</p>
+            
+            </span>
         </template>
 
         <template #right>    
