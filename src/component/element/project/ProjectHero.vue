@@ -13,7 +13,7 @@ const props = defineProps({
 </script>
 
 <template>
-    <UPageHero class="-m-25 ml-0 mr-0" :links="links" :ui="{
+    <UPageHero class="-mt-25 -mb-15" :links="links" :ui="{
         links: '-mt-5'
     }">
         <template #title>
@@ -29,13 +29,16 @@ const props = defineProps({
             <USeparator icon="catppuccin:java-class"/>
 
             <p class="text-primary text-xl font-light italic mt-5">{{ props.tagline }}</p>
-
-            <div class="flex gap-2 max-w-fit max-h-6 m-auto">
+            
+            <br>
+            <div class="flex-block max-w-fit max-h-6 m-auto">
                 <ShieldButton 
                 v-for="badge in props.badges"
                 v-bind="badge"
+                class="ml-1 mr-1"
                 />
             </div>
+            <br>
         </template>
 
     </UPageHero>

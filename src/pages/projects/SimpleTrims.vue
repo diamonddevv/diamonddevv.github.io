@@ -55,4 +55,6 @@ async function getVersion(d) {
 
     
     <p class="italic text-center text-xs">page work in progress</p>
+    <br>
+    
 </template>

@@ -97,7 +97,7 @@ const OTHER = ref([
     <UPageHero
         title="hi, im fynn."
         description="tinkerer, game dev hobbyist and engineering nerd."
-        class="-m-25 ml-0 mr-0"
+        class="-m-20 sm:-mt-25 ml-0 mr-0"
     />
     
 
@@ -108,7 +108,7 @@ const OTHER = ref([
 
         title="i make things, and sometimes they work"
         description="engineering student at RGU, aberdeen, scotland"
-        class="-m-20 ml-0 mr-0"
+        class="-m-10 ml-0 mr-0"
 
         :links="[
             {
