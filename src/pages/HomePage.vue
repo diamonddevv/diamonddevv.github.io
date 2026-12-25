@@ -17,7 +17,7 @@ const MODS = ref([
         icon: "material-symbols-light:apparel",
         title: "simple trims",
         description: "armor trims, made easier and jankier",
-        to: "https://modrinth.com/mod/simple-trims"
+        to: "/project/simple-trims"
     },
     {
         icon: "material-symbols-light:code-xml",
@@ -97,6 +97,7 @@ const OTHER = ref([
     <UPageHero
         title="hi, im fynn."
         description="tinkerer, game dev hobbyist and engineering nerd."
+        class="-m-25 ml-0 mr-0"
     />
     
 
@@ -107,6 +108,7 @@ const OTHER = ref([
 
         title="i make things, and sometimes they work"
         description="engineering student at RGU, aberdeen, scotland"
+        class="-m-20 ml-0 mr-0"
 
         :links="[
             {

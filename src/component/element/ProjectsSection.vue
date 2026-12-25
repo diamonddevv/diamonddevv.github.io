@@ -15,7 +15,7 @@ const props = defineProps({
 
 <template>
 
-<UPageSection :title="title" :icon="icon">
+<UPageSection :title="title" :icon="icon" class="-m-20 ml-0 mr-0">
 
     <template #description>
         <slot name="description"/>

@@ -14,7 +14,7 @@ declare module 'vue' {
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
     UApp: typeof import('./node_modules/.pnpm/@nuxt+ui@4.13.3_ccb273ed8f5dc505114cac8b429be12b/node_modules/@nuxt/ui/dist/runtime/components/App.vue')['default']
-    UBadge: typeof import('./node_modules/@nuxt/ui/dist/runtime/components/Badge.vue')['default']
+    UBadge: typeof import('./node_modules/.pnpm/@nuxt+ui@4.13.3_ccb273ed8f5dc505114cac8b429be12b/node_modules/@nuxt/ui/dist/runtime/components/Badge.vue')['default']
     UButton: typeof import('./node_modules/.pnpm/@nuxt+ui@4.13.3_ccb273ed8f5dc505114cac8b429be12b/node_modules/@nuxt/ui/dist/runtime/components/Button.vue')['default']
     UColorModeButton: typeof import('./node_modules/.pnpm/@nuxt+ui@4.13.3_ccb273ed8f5dc505114cac8b429be12b/node_modules/@nuxt/ui/dist/runtime/components/color-mode/ColorModeButton.vue')['default']
     UFooter: typeof import('./node_modules/.pnpm/@nuxt+ui@4.13.3_ccb273ed8f5dc505114cac8b429be12b/node_modules/@nuxt/ui/dist/runtime/components/Footer.vue')['default']
